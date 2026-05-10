@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="gbg" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#26201a"></stop>
+      <stop offset="100%" stop-color="#0a0807"></stop>
+    </radialGradient>
+    <radialGradient id="brass" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#f0d28a"></stop>
+      <stop offset="50%" stop-color="#a87a30"></stop>
+      <stop offset="100%" stop-color="#3d2810"></stop>
+    </radialGradient>
+    <radialGradient id="copper" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#e89868"></stop>
+      <stop offset="60%" stop-color="#9b4a26"></stop>
+      <stop offset="100%" stop-color="#3d1a0a"></stop>
+    </radialGradient>
+    <radialGradient id="steel" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#b8b8b8"></stop>
+      <stop offset="60%" stop-color="#5a5a5a"></stop>
+      <stop offset="100%" stop-color="#1a1a1a"></stop>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#gbg)"></rect>
+  <g fill="#000" opacity=".4">
+    <ellipse cx="600" cy="1450" rx="600" ry="60"></ellipse>
+  </g>
+  <g id="gear" stroke="#1a0d04" stroke-width="2">
+    <circle r="120" fill="url(#brass)"></circle>
+    <g fill="url(#brass)">
+      <rect x="-12" y="-140" width="24" height="40" rx="4"></rect>
+      <g transform="rotate(30)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+      <g transform="rotate(60)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+      <g transform="rotate(90)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+      <g transform="rotate(120)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+      <g transform="rotate(150)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+      <g transform="rotate(180)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+      <g transform="rotate(210)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+      <g transform="rotate(240)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+      <g transform="rotate(270)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+      <g transform="rotate(300)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+      <g transform="rotate(330)"><rect x="-12" y="-140" width="24" height="40" rx="4"></rect></g>
+    </g>
+    <circle r="30" fill="#1a0d04"></circle>
+    <circle r="14" fill="url(#brass)"></circle>
+  </g>
+  <g transform="translate(380 480) scale(1.6)"><use href="#gear"></use></g>
+  <g transform="translate(820 380) scale(1.0) rotate(15)" fill="url(#copper)" stroke="#1a0d04" stroke-width="2">
+    <circle r="120" fill="url(#copper)"></circle>
+    <g>
+      <rect x="-10" y="-138" width="20" height="36" rx="3"></rect>
+      <g transform="rotate(36)"><rect x="-10" y="-138" width="20" height="36" rx="3"></rect></g>
+      <g transform="rotate(72)"><rect x="-10" y="-138" width="20" height="36" rx="3"></rect></g>
+      <g transform="rotate(108)"><rect x="-10" y="-138" width="20" height="36" rx="3"></rect></g>
+      <g transform="rotate(144)"><rect x="-10" y="-138" width="20" height="36" rx="3"></rect></g>
+      <g transform="rotate(180)"><rect x="-10" y="-138" width="20" height="36" rx="3"></rect></g>
+      <g transform="rotate(216)"><rect x="-10" y="-138" width="20" height="36" rx="3"></rect></g>
+      <g transform="rotate(252)"><rect x="-10" y="-138" width="20" height="36" rx="3"></rect></g>
+      <g transform="rotate(288)"><rect x="-10" y="-138" width="20" height="36" rx="3"></rect></g>
+      <g transform="rotate(324)"><rect x="-10" y="-138" width="20" height="36" rx="3"></rect></g>
+    </g>
+    <circle r="24" fill="#1a0d04"></circle>
+  </g>
+  <g transform="translate(900 900) scale(2.2) rotate(8)"><use href="#gear"></use></g>
+  <g transform="translate(280 1080) scale(1.2) rotate(22)" stroke="#1a0d04" stroke-width="2">
+    <circle r="120" fill="url(#steel)"></circle>
+    <g fill="url(#steel)">
+      <rect x="-10" y="-140" width="20" height="40" rx="3"></rect>
+      <g transform="rotate(45)"><rect x="-10" y="-140" width="20" height="40" rx="3"></rect></g>
+      <g transform="rotate(90)"><rect x="-10" y="-140" width="20" height="40" rx="3"></rect></g>
+      <g transform="rotate(135)"><rect x="-10" y="-140" width="20" height="40" rx="3"></rect></g>
+      <g transform="rotate(180)"><rect x="-10" y="-140" width="20" height="40" rx="3"></rect></g>
+      <g transform="rotate(225)"><rect x="-10" y="-140" width="20" height="40" rx="3"></rect></g>
+      <g transform="rotate(270)"><rect x="-10" y="-140" width="20" height="40" rx="3"></rect></g>
+      <g transform="rotate(315)"><rect x="-10" y="-140" width="20" height="40" rx="3"></rect></g>
+    </g>
+    <circle r="24" fill="#1a0d04"></circle>
+    <circle r="10" fill="#d7402c"></circle>
+  </g>
+  <g opacity=".25" fill="none" stroke="#d7402c" stroke-width="1">
+    <circle cx="600" cy="600" r="240"></circle>
+    <circle cx="600" cy="600" r="380"></circle>
+  </g>
+</svg>

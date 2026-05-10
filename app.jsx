@@ -1,7 +1,7 @@
 // app.jsx — 時間創造部 main app + tweaks
 
 const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
-  "palette": "ink",
+  "palette": "porcelain",
   "display": "serif",
   "motion": "on",
   "accent": "#d7402c"
@@ -57,12 +57,10 @@ function ImageBand({ src, lat, ja, height }){
 }
 
 const CLOCK_IMAGES = {
-  pocketWatch: "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=1800&q=80&auto=format&fit=crop",
-  towerClock: "https://images.unsplash.com/photo-1501139083538-0139583c060f?w=1800&q=80&auto=format&fit=crop",
-  antiqueClock: "https://images.unsplash.com/photo-1495364141860-b0d03eccd065?w=1800&q=80&auto=format&fit=crop",
-  gears: "https://images.unsplash.com/photo-1518139622582-d7f2bd55fb91?w=1800&q=80&auto=format&fit=crop",
-  hourglass: "https://images.unsplash.com/photo-1501139083538-0139583c060f?w=1800&q=80&auto=format&fit=crop",
-  sundial: "https://images.unsplash.com/photo-1488229297570-58520851e868?w=1800&q=80&auto=format&fit=crop",
+  pocketWatch: "assets/clock-pocket.svg",
+  towerClock: "assets/clock-tower.svg",
+  antiqueClock: "assets/clock-antique.svg",
+  gears: "assets/clock-gears.svg",
 };
 
 function ClockImagePair({ a, b }){
